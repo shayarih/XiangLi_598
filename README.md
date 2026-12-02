@@ -1,6 +1,6 @@
 # ws_mini — Robotis MINI camera motion imitation
 
-Catkin workspace for the ECE 598 final project. A person stands in front of a camera and a ROBOTIS MINI imitates their arms and legs in real time (left maps to left, right to right), in MuJoCo simulation and on the real robot.
+Catkin workspace for the ECE 598 final project. A person stands in front of a camera and a ROBOTIS MINI mirrors their arms and legs in real time (left maps to left, right to right), in MuJoCo simulation and on the real robot.
 
 | Mode | Launch file | What drives the joints |
 |---|---|---|
